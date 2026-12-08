@@ -1,0 +1,9 @@
+# Large binary data goes through Git LFS (GitHub rejects files over 100 MB)
+*.parquet filter=lfs diff=lfs merge=lfs -text
+*.zip     filter=lfs diff=lfs merge=lfs -text
+
+# Normalize text line endings
+*.py    text eol=lf
+*.ipynb text eol=lf
+*.csv   text
+*.md    text

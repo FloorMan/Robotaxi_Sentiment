@@ -1,0 +1,46 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.obsidian/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Raw Reddit dumps: rebuild them by unzipping data/Reddit_Data.zip ---
+data/*.jsonl
+
+# --- Generated outputs (rebuilt by the scripts/notebooks) ---
+Scripts/figures/
+Scripts/models/
+Scripts/path/
+Scripts/Claude outputs/
+
+# --- Documents, notes and other non-code files ---
+*.pdf
+*.docx
+*.pptx
+*.tex
+*.htm
+*.html
+*.synctex.gz
+
+# --- Third-party clones ---
+arctic_shift/
