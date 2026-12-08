@@ -1,0 +1,17 @@
+{
+  "subreddit": "asksf",
+  "tier": "C",
+  "posts_raw": 1090,
+  "posts_after_dead": 714,
+  "posts_after_redact": 714,
+  "posts_deleted_author": 6,
+  "posts_after_bots": 708,
+  "posts_after_distinguished": 708,
+  "posts_after_crosspost": 706,
+  "posts_after_dedupe": 706,
+  "posts_clean": 706,
+  "posts_in_window": 0,
+  "posts_kept": 0,
+  "has_comments_file": false,
+  "stage0_version": "0.1"
+}

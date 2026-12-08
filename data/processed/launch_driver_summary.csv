@@ -1,0 +1,61 @@
+city,aspect,sentiment,group_n_pre,group_n_post,top_before,top_after,top_after_threads,same_top,biggest_rise,biggest_fall
+All launch cities,Service quality,negative,34,145,claims Waymo lacks necessary tech (18%),criticizes limited city and coverage availability (13%),11.0,False,criticizes limited city and coverage availability (+13%),getting stuck in traffic (-6%)
+All launch cities,Service quality,positive,55,104,waymo delivers on expectations without surprises (25%),waymo delivers on expectations without surprises (13%),9.0,True,avoids congestion and red lights (+6%),waymo delivers on expectations without surprises (-12%)
+All launch cities,Safety & driving,negative,68,212,Waymo causing traffic and dangerous situations (19%),Waymo causing traffic and dangerous situations (18%),23.0,True,left turn out of wrong lane (+4%),robotaxi less safe due to hubris (-9%)
+All launch cities,Safety & driving,positive,86,147,Waymo safer than most human drivers (23%),Waymo safer than most human drivers (20%),17.0,True,handles freeway situations well (+6%),robotaxis much safer than human driving (-10%)
+All launch cities,Price & value,negative,10,65,waymo more expensive than Uber/Lyft (30%),more expensive than Uber/Lyft (22%),9.0,False,high cost will price users out of subscriptions (+8%),companies want to kill human driver jobs (-16%)
+All launch cities,Price & value,positive,12,53,cheaper than Uber or Lyft (42%),Waymo cheaper than Uber (25%),8.0,False,Waymo cheaper than Uber (+25%),cheaper than Uber or Lyft (-19%)
+All launch cities,Traffic & urban,negative,31,31,complains about adding to vehicle congestion (61%),complains about adding to vehicle congestion (52%),15.0,True,Waymos contribute to traffic congestion (+10%),complains about adding to vehicle congestion (-10%)
+All launch cities,Traffic & urban,positive,5,10,,fewer vehicles reduce congestion and parking (40%),3.0,,,
+All launch cities,Accessibility & equity,negative,5,9,,,,,,
+All launch cities,Accessibility & equity,positive,1,7,,,,,,
+Miami,Service quality,negative,11,65,claims Waymo lacks necessary tech (27%),claims Waymo lacks necessary tech (11%),5.0,True,criticizes seat spacing and vehicle length (+9%),claims Waymo lacks necessary tech (-17%)
+Miami,Service quality,positive,16,44,waymo delivers on expectations without surprises (56%),waymo delivers on expectations without surprises (14%),5.0,True,better service than traditional Ubers (+11%),waymo delivers on expectations without surprises (-43%)
+Miami,Safety & driving,negative,14,68,Waymo causing traffic and dangerous situations (36%),blocking the road and traffic (15%),5.0,False,left turn out of wrong lane (+4%),Waymo causing traffic and dangerous situations (-24%)
+Miami,Safety & driving,positive,17,44,Waymo safer than most human drivers (29%),Waymo safer than most human drivers (23%),7.0,True,handles freeway situations well (+7%),robotaxis much safer than human driving (-23%)
+Miami,Price & value,negative,4,46,,more expensive than Uber/Lyft (24%),6.0,,,
+Miami,Price & value,positive,1,28,,cheaper than Uber or Lyft (32%),5.0,,,
+Miami,Traffic & urban,negative,7,12,,complains about adding to vehicle congestion (58%),6.0,,,
+Miami,Traffic & urban,positive,5,1,,,,,,
+Miami,Accessibility & equity,negative,0,5,,,,,,
+Miami,Accessibility & equity,positive,0,1,,,,,,
+Orlando,Service quality,negative,1,42,,criticizes limited city and coverage availability (26%),4.0,,,
+Orlando,Service quality,positive,5,30,,reduces empty buses and improves transit efficiency (17%),4.0,,,
+Orlando,Safety & driving,negative,3,79,,Waymo causing traffic and dangerous situations (20%),9.0,,,
+Orlando,Safety & driving,positive,2,49,,Waymo safer than most human drivers (18%),6.0,,,
+Orlando,Price & value,negative,0,9,,,,,,
+Orlando,Price & value,positive,2,13,,Waymo cheaper than Uber (31%),3.0,,,
+Orlando,Traffic & urban,negative,2,11,,complains about adding to vehicle congestion (45%),5.0,,,
+Orlando,Traffic & urban,positive,0,8,,,,,,
+Orlando,Accessibility & equity,negative,1,3,,,,,,
+Orlando,Accessibility & equity,positive,0,3,,,,,,
+Tampa,Service quality,negative,22,38,claims Waymo lacks necessary tech (14%),claims Waymo lacks necessary tech (16%),3.0,True,criticizes limited city and coverage availability (+8%),criticizes seat spacing and vehicle length (-9%)
+Tampa,Service quality,positive,34,30,waymo delivers on expectations without surprises (15%),waymo delivers on expectations without surprises (20%),2.0,True,avoids bad human driver experience (+7%),remote assistance and support (-15%)
+Tampa,Safety & driving,negative,51,65,robotaxi less safe due to hubris (22%),Waymo causing traffic and dangerous situations (23%),8.0,False,Waymo causing traffic and dangerous situations (+7%),robotaxi less safe due to hubris (-12%)
+Tampa,Safety & driving,positive,67,54,Waymo safer than most human drivers (21%),Waymo safer than most human drivers (19%),4.0,True,human drivers are dangerous (+7%),robotaxis much safer than human driving (-10%)
+Tampa,Price & value,negative,6,10,,waymo more expensive than Uber/Lyft (30%),2.0,,,
+Tampa,Price & value,positive,9,12,,Waymo cheaper than Uber (25%),2.0,,,
+Tampa,Traffic & urban,negative,22,8,complains about adding to vehicle congestion (59%),,,,,
+Tampa,Traffic & urban,positive,0,1,,,,,,
+Tampa,Accessibility & equity,negative,4,1,,,,,,
+Tampa,Accessibility & equity,positive,1,3,,,,,,
+Austin (comparison),Service quality,negative,776,826,claims Waymo lacks necessary tech (15%),claims Waymo lacks necessary tech (16%),33.0,True,frustrating long detour route (+7%),criticizes reckless Tesla behavior (-10%)
+Austin (comparison),Service quality,positive,705,588,waymo delivers on expectations without surprises (32%),waymo delivers on expectations without surprises (22%),23.0,True,advice to call support for lost items (+5%),waymo delivers on expectations without surprises (-11%)
+Austin (comparison),Safety & driving,negative,1764,1356,Waymo causing traffic and dangerous situations (23%),Waymo causing traffic and dangerous situations (21%),50.0,True,blocked emergency vehicles (+3%),claims Tesla has not solved safety (-4%)
+Austin (comparison),Safety & driving,positive,1250,895,Waymo safer than most human drivers (35%),Waymo safer than most human drivers (31%),51.0,True,human drivers are dangerous (+2%),Waymo safer than most human drivers (-4%)
+Austin (comparison),Price & value,negative,76,83,companies want to kill human driver jobs (28%),complains about high fare for short ride (24%),6.0,False,waymo more expensive than Uber/Lyft (+11%),companies want to kill human driver jobs (-20%)
+Austin (comparison),Price & value,positive,89,115,wants discount on per ride costs (22%),"no tip required, cheaper than Uber (23%)",7.0,False,low cost per vehicle advantage (+9%),wants discount on per ride costs (-9%)
+Austin (comparison),Traffic & urban,negative,259,368,complains about adding to vehicle congestion (61%),complains about adding to vehicle congestion (59%),34.0,True,robotaxis currently increase traffic congestion (+5%),Waymos contribute to traffic congestion (-3%)
+Austin (comparison),Traffic & urban,positive,67,107,fewer vehicles reduce congestion and parking (39%),EVs have better eco cost (41%),5.0,False,EVs have better eco cost (+22%),Waymo presence on roads (-16%)
+Austin (comparison),Accessibility & equity,negative,18,0,automation reducing job opportunities for low income drivers (33%),,,,,
+Austin (comparison),Accessibility & equity,positive,20,1,mentions benefits for disability accessibility to transportation (85%),,,,,
+San Francisco (comparison),Service quality,negative,1984,1016,claims Waymo lacks necessary tech (13%),claims Waymo lacks necessary tech (15%),33.0,True,incomplete parking practice (+3%),reliability issues delaying adoption (-1%)
+San Francisco (comparison),Service quality,positive,962,328,waymo delivers on expectations without surprises (27%),waymo delivers on expectations without surprises (22%),23.0,True,better service than traditional Ubers (+5%),waymo delivers on expectations without surprises (-4%)
+San Francisco (comparison),Safety & driving,negative,3129,1734,Waymo causing traffic and dangerous situations (16%),Waymo causing traffic and dangerous situations (20%),39.0,True,Waymo causing traffic and dangerous situations (+4%),human drivers kill pets/people but no reaction (-4%)
+San Francisco (comparison),Safety & driving,positive,1778,718,Waymo safer than most human drivers (29%),Waymo safer than most human drivers (30%),31.0,True,safety better than human drivers (+2%),suggests emergency vehicle signal detection (-2%)
+San Francisco (comparison),Price & value,negative,310,293,waymo more expensive than Uber/Lyft (26%),waymo more expensive than Uber/Lyft (28%),14.0,True,prices have been raised recently (+7%),suggests Tesla might not be profitable vs Waymo (-5%)
+San Francisco (comparison),Price & value,positive,193,71,Waymo cheaper than Uber (26%),Waymo cheaper than Uber (23%),6.0,True,low cost per vehicle advantage (+10%),cheaper than Uber or Lyft (-10%)
+San Francisco (comparison),Traffic & urban,negative,543,324,complains about adding to vehicle congestion (75%),complains about adding to vehicle congestion (82%),45.0,True,complains about adding to vehicle congestion (+7%),Waymos contribute to traffic congestion (-7%)
+San Francisco (comparison),Traffic & urban,positive,120,39,fewer vehicles reduce congestion and parking (59%),fewer vehicles reduce congestion and parking (56%),9.0,True,Better public transit reduces cars on roads (+5%),claims AVs will improve traffic flow (-3%)
+San Francisco (comparison),Accessibility & equity,negative,51,30,noting high cost makes service inaccessible for working class (25%),questions accessibility of high entry cars for elderly (27%),2.0,False,questions accessibility of high entry cars for elderly (+19%),noting high cost makes service inaccessible for working class (-19%)
+San Francisco (comparison),Accessibility & equity,positive,49,29,mentions benefits for disability accessibility to transportation (61%),mentions benefits for disability accessibility to transportation (52%),4.0,True,waymo helps people with disabilities (+12%),mentions benefits for disability accessibility to transportation (-10%)

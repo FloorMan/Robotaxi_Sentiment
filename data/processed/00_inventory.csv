@@ -1,0 +1,38 @@
+subreddit,tier,posts_file,posts_mb,comments_file,comments_mb,status
+asksf,C,r_asksf_posts.jsonl,2.8,,,posts only
+atlanta,C,r_atlanta_posts.jsonl,95.0,r_atlanta_comments.jsonl,3.8,posts + comments
+austin,C,r_austin_posts.jsonl,253.4,r_austin_comments.jsonl,29.9,posts + comments
+autonomousvehicles,A,r_autonomousvehicles_posts.jsonl,3.6,r_autonomousvehicles_comments.jsonl,4.9,posts + comments
+avride,A,r_avride_posts.jsonl,0.0,r_avride_comments.jsonl,0.0,posts + comments
+bayarea,C,r_bayarea_posts.jsonl,230.4,r_bayarea_comments.jsonl,13.7,posts + comments
+cars,B,r_cars_posts.jsonl,75.4,r_cars_comments.jsonl,2.9,posts + comments
+charlotte,C,r_charlotte_posts.jsonl,95.3,r_charlotte_comments.jsonl,1.4,posts + comments
+dallas,C,r_dallas_posts.jsonl,142.2,r_dallas_comments.jsonl,3.8,posts + comments
+denver,C,r_denver_posts.jsonl,178.1,r_denver_comments.jsonl,9.5,posts + comments
+edenprairie,C,r_edenprairie_posts.jsonl,0.2,,,posts only
+electricvehicles,B,r_electricvehicles_posts.jsonl,88.4,r_electricvehicles_comments.jsonl,22.4,posts + comments
+florida,C,r_florida_posts.jsonl,128.9,r_florida_comments.jsonl,0.3,posts + comments
+futurology,B,r_futurology_posts.jsonl,77.6,r_futurology_comments.jsonl,16.3,posts + comments
+grandrapids,C,r_grandrapids_posts.jsonl,86.1,r_grandrapids_comments.jsonl,0.1,posts + comments
+houston,C,r_houston_posts.jsonl,158.1,r_houston_comments.jsonl,2.2,posts + comments
+jacksonville,C,r_jacksonville_posts.jsonl,62.7,r_jacksonville_comments.jsonl,2.6,posts + comments
+lasvegas,C,r_lasvegas_posts.jsonl,50.8,r_lasvegas_comments.jsonl,0.8,posts + comments
+losangeles,C,r_losangeles_posts.jsonl,101.1,r_losangeles_comments.jsonl,3.8,posts + comments
+miami,C,r_miami_posts.jsonl,318.0,r_miami_comments.jsonl,4.2,posts + comments
+nashville,C,r_nashville_posts.jsonl,77.2,r_nashville_comments.jsonl,7.2,posts + comments
+orlando,C,r_orlando_posts.jsonl,54.1,r_orlando_comments.jsonl,3.0,posts + comments
+phoenix,C,r_phoenix_posts.jsonl,79.6,r_phoenix_comments.jsonl,5.0,posts + comments
+sanantonio,C,r_sanantonio_posts.jsonl,115.9,r_sanantonio_comments.jsonl,2.1,posts + comments
+sandiego,C,r_sandiego_posts.jsonl,189.0,r_sandiego_comments.jsonl,5.9,posts + comments
+sanfrancisco,C,r_SanFrancisco_posts.jsonl,704.6,r_sanfrancisco_comments.jsonl,94.2,posts + comments
+selfdrivingcars,A,r_SelfDrivingCars_posts.jsonl,70.4,r_selfdrivingcars_comments.jsonl,449.1,posts + comments
+sfv,C,r_sfv_posts.jsonl,35.4,r_sfv_comments.jsonl,0.2,posts + comments
+tampa,C,r_tampa_posts.jsonl,36.6,r_tampa_comments.jsonl,4.1,posts + comments
+tampabay,C,r_tampabay_posts.jsonl,10.6,r_tampabay_comments.jsonl,0.0,posts + comments
+teslafsd,B,r_teslafsd_posts.jsonl,47.5,r_teslafsd_comments.jsonl,54.2,posts + comments
+teslamotors,B,r_teslamotors_posts.jsonl,28.0,r_teslamotors_comments.jsonl,12.4,posts + comments
+transit,B,r_transit_posts.jsonl,75.5,r_transit_comments.jsonl,3.1,posts + comments
+vegas,C,r_vegas_posts.jsonl,111.9,r_vegas_comments.jsonl,2.3,posts + comments
+vegaslocals,C,r_vegaslocals_posts.jsonl,126.1,r_vegaslocals_comments.jsonl,1.7,posts + comments
+waymo,A,r_Waymo_posts.jsonl,40.8,r_waymo_comments.jsonl,211.3,posts + comments
+zoox_inc,A,r_zoox_inc_posts.jsonl,0.5,r_zoox_inc_comments.jsonl,1.0,posts + comments

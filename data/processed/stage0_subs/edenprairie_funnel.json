@@ -1,0 +1,17 @@
+{
+  "subreddit": "edenprairie",
+  "tier": "C",
+  "posts_raw": 32,
+  "posts_after_dead": 32,
+  "posts_after_redact": 32,
+  "posts_deleted_author": 0,
+  "posts_after_bots": 32,
+  "posts_after_distinguished": 31,
+  "posts_after_crosspost": 20,
+  "posts_after_dedupe": 20,
+  "posts_clean": 20,
+  "posts_in_window": 20,
+  "posts_kept": 0,
+  "has_comments_file": false,
+  "stage0_version": "0.1"
+}
