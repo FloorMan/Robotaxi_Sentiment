@@ -1,0 +1,30 @@
+# Python 3.14 (conda env: pydata-book)
+#
+# Environment fix (required for UMAP / any numpy or scipy linear algebra):
+# conda-forge MKL 2026.1's default Intel-OpenMP threading layer crashes in this env
+# (Windows error 0xc06d007f, even on numpy.linalg.svd). It is set per-env with:
+#   conda env config vars set -n pydata-book MKL_THREADING_LAYER=TBB
+# and must be in place before Python starts (setting it inside a notebook is too late).
+# The `research` env (Python 3.12) needs it too: without it, importing torch after numpy has done any
+# linear algebra fails with "WinError 127 ... torch\lib\shm.dll", because MKL's Intel threading layer
+# loads conda's libiomp5md.dll and torch then can't use its own copy. Set 2026-10-27:
+#   conda env config vars set -n research MKL_THREADING_LAYER=TBB
+
+# --- Stage 0 (data prep) ---
+pandas==3.0.5
+numpy==2.5.2
+pyarrow==25.0.0
+
+# --- Stages A-C (installed 2026-10-09) ---
+# torch comes from the PyTorch CUDA 13.0 index (RTX 5070 / Blackwell needs CUDA >= 12.8):
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+bertopic==0.17.4
+umap-learn==0.5.12
+hdbscan==0.8.44
+numba==0.67.0
+sentence-transformers==6.1.0
+transformers==5.19.0
+python-dotenv==1.1.1
+scikit-learn==1.9.0
+pydantic==2.14.0
